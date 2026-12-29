@@ -1,0 +1,1 @@
+{"id": "/co-tuong-online/offline/", "name": "Cờ Tướng Mùa Offline", "short_name": "Cờ Tướng Offline", "lang": "vi", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#0c1230", "theme_color": "#0c1230", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
