@@ -35,7 +35,7 @@ header{display:flex;gap:8px;align-items:center;padding:8px 10px}
 #bQuit{flex:0 0 auto;padding:4px 10px;font-size:12px;white-space:nowrap}
 #turn.late{outline:2px solid #ff4a2a;color:#ffd0c0}
 #note{flex:1;min-width:0;font-size:12px;color:#d8c39c}
-#stage{flex:1;min-height:0;position:relative;overflow:hidden}
+#stage{flex:1;min-height:0;position:relative;overflow:hidden;isolation:isolate}
 #gl{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block}
 #banner{position:absolute;left:0;right:0;top:30%;text-align:center;font:900 min(44px,11vw)/1.1 serif;color:#ffd76a;text-shadow:0 0 18px #c2200f,0 3px 0 #5a0d05;pointer-events:none;opacity:0;transform:scale(1.6);transition:.25s}
 #banner.on{opacity:1;transform:scale(1)}
